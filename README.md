@@ -1,4 +1,5 @@
 # Structural Inductive Bias Outweighs 1D Parameter Scale in mRNA Hydrolysis Prediction and Uncertainty-Aware Inverse Vaccine Design
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25280953.svg)](https://doi.org/10.5281/zenodo.25280953)
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--5780--3385-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-5780-3385)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
