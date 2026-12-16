@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, conformal calibration code, or designed mRNA sequences, please cite this work as below."
+type: software
+title: "Structural Inductive Bias Outweighs 1D Parameter Scale in mRNA Hydrolysis Prediction and Uncertainty-Aware Inverse Vaccine Design"
+authors:
+  - family-names: "Nguyen"
+    given-names: "Bao-Trung"
+    orcid: "https://orcid.org/0009-0009-5780-3385"
+    email: "trungyds16@gmail.com"
+    affiliation: "Independent Researcher, Pharmaceutical R&D, Ho Chi Minh City, Vietnam"
+repository-code: "https://github.com/trungyds16-coder/mrna-structure-conformal-design"
+version: "1.0.0"
+date-released: "2026-12-16"
+license: "MIT"
+keywords:
+  - mRNA stability
+  - in-line hydrolysis
+  - 2D structural inductive bias
+  - RNA foundation models
+  - RibonanzaNet
+  - conformal prediction
+  - inverse vaccine design
+  - 5' UTR-CDS co-design
+abstract: >-
+  Zero-leakage homology-free benchmark (<=80% sequence identity, SHA-256 verified),
+  Split and Mondrian Conformal Prediction framework, external validation on Leppek et al. (2022)
+  and 10,000 Stanford Ribonanza transcripts, and GPU Oracle-guided Conformal Pareto inverse
+  vaccine design pipeline across six viral vaccine targets.

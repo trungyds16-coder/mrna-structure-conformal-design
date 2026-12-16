@@ -1,0 +1,21 @@
+{
+  "version": "v8.0_modular",
+  "created_utc": "2026-12-14T14:32:49Z",
+  "split_sha256": "1384338c63ff3264ee5cd83bea2c56897ce9e525d7f33f5655875e0b89f9e68d",
+  "openvaccine_stats": {
+    "n_total": 2400,
+    "n_clusters_80pct": 721,
+    "n_outer_test": 479,
+    "n_outer_test_high_snr": 317,
+    "n_inner_cv": 1921,
+    "n_inner_cv_high_snr": 1272,
+    "max_outer_inner_aligned_id": 0.7927,
+    "max_inner_fold_aligned_id": 0.7927,
+    "structure_engine": "100% ViennaRNA (MFE + bpRNA-loop + PF BPP f16)"
+  },
+  "external_datasets": {
+    "leppek_2022": "ready (51 rows from analysis/superfolders_ALL.csv)",
+    "ribonanza_subset": "ready (10000 rows from Kaggle CPU v8.1)"
+  },
+  "runtime_sec": 78.6
+}

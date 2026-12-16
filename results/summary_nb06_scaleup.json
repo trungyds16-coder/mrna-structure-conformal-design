@@ -1,0 +1,105 @@
+{
+  "version": "v9.2_nb06_turbo_patched",
+  "gpu": "Tesla T4",
+  "peak_vram_gb": 3.58,
+  "pop_size": 256,
+  "n_gens": 40,
+  "phase1_ribonanza_10k": {
+    "n_evaluated_seqs": 10000,
+    "n_evaluated_nucleotides": 1004663,
+    "global": {
+      "spearman_ribo": 0.2204,
+      "pearson_ribo": 0.137,
+      "spearman_bigru": 0.2699,
+      "spearman_ens": 0.2529,
+      "median_per_seq_rho_ribo": 0.1754,
+      "median_per_seq_rho_bigru": 0.2194,
+      "median_per_seq_rho_ens": 0.2027
+    },
+    "by_length_bucket": {
+      "<=115 nt (In-Domain)": {
+        "n_seqs": 122,
+        "median_rho_ribo": 0.4368,
+        "mean_rho_ribo": 0.4172,
+        "median_rho_bigru": 0.3083,
+        "median_rho_ens": 0.3723
+      },
+      "116-160 nt (Mid-Extrap)": {
+        "n_seqs": 124,
+        "median_rho_ribo": 0.3414,
+        "mean_rho_ribo": 0.3382,
+        "median_rho_bigru": 0.2707,
+        "median_rho_ens": 0.3127
+      },
+      "161-206 nt (Long-Extrap)": {
+        "n_seqs": 9754,
+        "median_rho_ribo": 0.1697,
+        "mean_rho_ribo": 0.1667,
+        "median_rho_bigru": 0.2174,
+        "median_rho_ens": 0.1989
+      }
+    },
+    "runtime_sec": 689.9
+  },
+  "phase2_oracle_codesign_summary": {
+    "CAI_Max": {
+      "deg_ucb95": 0.8431,
+      "unpaired_prob": 0.4565,
+      "mfe_5prime39": -9.7167,
+      "u_frac": 0.123,
+      "cai": 1.0
+    },
+    "LinearDesign_lam0.5": {
+      "deg_ucb95": 0.6986,
+      "unpaired_prob": 0.2611,
+      "mfe_5prime39": -9.0833,
+      "u_frac": 0.1925,
+      "cai": 0.8444
+    },
+    "LinearDesign_lam2.0": {
+      "deg_ucb95": 0.7086,
+      "unpaired_prob": 0.2967,
+      "mfe_5prime39": -8.7833,
+      "u_frac": 0.1717,
+      "cai": 0.9002
+    },
+    "LinearDesign_lam4.0": {
+      "deg_ucb95": 0.7457,
+      "unpaired_prob": 0.336,
+      "mfe_5prime39": -7.8833,
+      "u_frac": 0.1639,
+      "cai": 0.9481
+    },
+    "NB06_Oracle_Conformal_Pareto": {
+      "deg_ucb95": 0.6461,
+      "unpaired_prob": 0.3172,
+      "mfe_5prime39": -6.7333,
+      "u_frac": 0.1699,
+      "cai": 0.866
+    }
+  },
+  "phase3_end2end_utr_cds_summary": {
+    "BNT162b2 + LinearDesign_lam2": {
+      "utr_mrl": 0.6001,
+      "mfe_junction_89nt": -23.1667,
+      "kozak_aug_open_prob": 0.4601,
+      "full_tx_u_frac": 0.1795,
+      "full_tx_ribo_ucb95": 0.7935
+    },
+    "P01_Pareto + NB06_Oracle_CDS": {
+      "utr_mrl": 1.0624,
+      "mfe_junction_89nt": -14.1233,
+      "kozak_aug_open_prob": 0.468,
+      "full_tx_u_frac": 0.1543,
+      "full_tx_ribo_ucb95": 0.7366
+    },
+    "mRNA1273 + LinearDesign_lam2": {
+      "utr_mrl": 1.15,
+      "mfe_junction_89nt": -12.0667,
+      "kozak_aug_open_prob": 0.5507,
+      "full_tx_u_frac": 0.1504,
+      "full_tx_ribo_ucb95": 0.7596
+    }
+  },
+  "total_runtime_min": 86.22
+}

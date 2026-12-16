@@ -1,0 +1,22 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Secrets & credentials
+kaggle.json
+client_secret*.json
+token.json
+.env
+
+# Large raw datasets & model weights (archive via Zenodo / Release instead)
+*.pt
+*.pth
+*.ckpt
+*.tar
+*.tar.gz
+*.zip
+data/raw/
+checkpoints/
